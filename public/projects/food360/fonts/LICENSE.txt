@@ -1,0 +1,11 @@
+Tipografías locales obtenidas de los recursos existentes en Food360 (apps/client):
+
+- Plus Jakarta Sans (plus-jakarta-sans-latin.woff2, plus-jakarta-sans-latin-ext.woff2)
+  Licencia: SIL Open Font License 1.1 (OFL-1.1)
+  Autores: Tokotype
+
+- Playfair Display (playfair-display-latin.woff2, playfair-display-latin-ext.woff2)
+  Licencia: SIL Open Font License 1.1 (OFL-1.1)
+  Autores: Claus Eggers Sørensen
+
+Uso 100% local mediante @font-face y staticFile() en Remotion, sin descargas externas durante el render.

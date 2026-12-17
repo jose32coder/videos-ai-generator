@@ -1,0 +1,24 @@
+[
+  {
+    "id": "vo-scene-01",
+    "scene": 1,
+    "audioFile": "projects/food360/audio/voice/male/scene01.mp3",
+    "chars": 126,
+    "targetFrames": 203,
+    "targetSec": 6.77,
+    "actualSec": 7.6,
+    "actualFrames": 229,
+    "fitsSlot": false
+  },
+  {
+    "id": "vo-scene-06",
+    "scene": 6,
+    "audioFile": "projects/food360/audio/voice/male/scene06.mp3",
+    "chars": 102,
+    "targetFrames": 167,
+    "targetSec": 5.57,
+    "actualSec": 6.27,
+    "actualFrames": 189,
+    "fitsSlot": false
+  }
+]

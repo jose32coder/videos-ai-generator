@@ -1,0 +1,29 @@
+# Dependencias y cachés
+node_modules/
+.remotion/
+.cache/
+
+# Secretos y credenciales locales (NUNCA subir a GitHub)
+.env
+.env.*
+!.env.example
+
+# Salidas renderizadas, referencias locales y videos binarios pesados
+out/
+references/
+*.mp4
+*.mov
+*.mkv
+*.webm
+
+# Pistas de audio generadas o locuciones pesadas (conservar scripts generadores y LICENSE.txt)
+public/projects/*/audio/*.wav
+public/projects/*/audio/voice/*.mp3
+public/projects/*/audio/voice/*.wav
+
+# Logs y archivos del sistema
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db

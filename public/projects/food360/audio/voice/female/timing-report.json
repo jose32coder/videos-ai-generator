@@ -1,0 +1,68 @@
+[
+  {
+    "id": "vo-scene-01",
+    "scene": 1,
+    "audioFile": "projects/food360/audio/voice/female/scene01.mp3",
+    "chars": 126,
+    "targetFrames": 203,
+    "targetSec": 6.77,
+    "actualSec": 7.71,
+    "actualFrames": 232,
+    "fitsSlot": false
+  },
+  {
+    "id": "vo-scene-02",
+    "scene": 2,
+    "audioFile": "projects/food360/audio/voice/female/scene02.mp3",
+    "chars": 149,
+    "targetFrames": 271,
+    "targetSec": 9.03,
+    "actualSec": 8.72,
+    "actualFrames": 262,
+    "fitsSlot": true
+  },
+  {
+    "id": "vo-scene-03",
+    "scene": 3,
+    "audioFile": "projects/food360/audio/voice/female/scene03.mp3",
+    "chars": 120,
+    "targetFrames": 209,
+    "targetSec": 6.97,
+    "actualSec": 6.95,
+    "actualFrames": 209,
+    "fitsSlot": true
+  },
+  {
+    "id": "vo-scene-04",
+    "scene": 4,
+    "audioFile": "projects/food360/audio/voice/female/scene04.mp3",
+    "chars": 137,
+    "targetFrames": 265,
+    "targetSec": 8.83,
+    "actualSec": 8.62,
+    "actualFrames": 259,
+    "fitsSlot": true
+  },
+  {
+    "id": "vo-scene-05",
+    "scene": 5,
+    "audioFile": "projects/food360/audio/voice/female/scene05.mp3",
+    "chars": 181,
+    "targetFrames": 309,
+    "targetSec": 10.3,
+    "actualSec": 10.71,
+    "actualFrames": 322,
+    "fitsSlot": false
+  },
+  {
+    "id": "vo-scene-06",
+    "scene": 6,
+    "audioFile": "projects/food360/audio/voice/female/scene06.mp3",
+    "chars": 102,
+    "targetFrames": 167,
+    "targetSec": 5.57,
+    "actualSec": 6.27,
+    "actualFrames": 189,
+    "fitsSlot": false
+  }
+]

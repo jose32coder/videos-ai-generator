@@ -1,0 +1,9 @@
+Licencias de Audio — Food360 Product Video
+
+1. food360-theme.wav
+   - Origen: Composición instrumental original generada determinísticamente mediante scripts/generate-audio.ts específicamente para este proyecto (54.0 s, 48 kHz estéreo, 108 BPM).
+   - Licencia: CC0 1.0 Universal / Uso comercial y promocional libre de regalías para Food360.
+
+2. kds-sound-notification.mp3
+   - Origen: Recurso propio existente en el repositorio Food360 (apps/admin/public/notifications/kds-sound-notification.mp3).
+   - Uso: Micro-efecto sutil de notificación KDS/pedido en la pieza promocional del propio producto Food360.

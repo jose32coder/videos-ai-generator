@@ -1,0 +1,15 @@
+# Storyboard v2 (Fase 3) — Food360 Promo (54.0 s / 1620 frames @ 30 FPS)
+
+> **Cálculo exacto `TransitionSeries`**:  
+> `195 + 285 + 270 + 330 + 330 + 285 = 1695 frames brutos`  
+> `5 transiciones × 15 frames = -75 frames de solapamiento`  
+> **Duración neta exacta**: **`1620 frames = 54.00 segundos @ 30 FPS`**
+
+| # | Escena | Tiempo Neto | Bruto / Neto | Guion Oficial Aprobado (ES-LATAM) | Coreografía Motion y 3D |
+| - | --- | --- | --- | --- | --- |
+| **1** | **Apertura en 2 Tiempos** | `00:00.0 – 00:06.0` | `195 f` / `180 f` | *"Gestionar un restaurante no debería ser complicado. Con Food360, conecta toda tu operación desde una sola plataforma."* | Cámara orbital 3D (4 anillos + 2 nodos) acercándose sobre la frase gancho → giro 22° + revelado por máscara del logo oficial **Food360** y 5 pills en cascada. |
+| **2** | **Experiencia Cliente 3D** | `00:06.0 – 00:15.0` | `285 f` / `270 f` | *"Ofrece a tus clientes una carta digital moderna, donde exploran tus platos y envían su pedido en segundos desde su celular o el código QR de la mesa."* | Smartphone en perspectiva 3D (`rotateY/X`) + parallax de fondo. Tap ripple en *"Nuestra carta"* → slide lateral a carta real → tarjeta parallax `Burrata con Chili Crunch · $14.00` → scroll real con contador `1 → 2 → 3` → slide a `Tu comanda` + confirmación `F360-004821`. |
+| **3** | **Pedidos en Vivo** | `00:15.0 – 00:23.5` | `270 f` / `255 f` | *"Cada pedido llega al instante a tu panel administrativo, mientras el cliente sigue el estado de su orden en tiempo real."* | Rack focus (`blur → 0`) en Admin + curva Bézier luminosa con pulso → zoom de cámara virtual en fila `F360-004821` + tarjeta extraída en parallax → retroceso + pill de estados sincronizados (`Recibido → Confirmado → En cocina KDS`). |
+| **4** | **Cocina KDS y Mesas QR** | `00:23.5 – 00:34.0` | `330 f` / `315 f` | *"Organiza tu cocina con una pantalla KDS en vivo para cada preparación, y mantén cada mesa bajo control con sesiones activas y códigos QR."* | Recorrido focal luminoso por las 3 columnas reales del KDS (`Pendientes → En Preparación #A48210 Mesa 4 → Listos`) → transición espacial 3D a `Mesas` → foco en `MESA #4` → modal real `QR de Mesa #4` con barrido óptico editorial. |
+| **5** | **Dashboard, Ventas y Alertas** | `00:34.0 – 00:44.5` | `330 f` / `315 f` | *"Consulta tus ventas, ticket promedio y rendimiento de tu negocio desde un dashboard claro. Además, recibe notificaciones para mantenerte al tanto de lo que sucede en tu restaurante."* | Cámara virtual en Dashboard + tarjeta parallax `Ventas de hoy $1,842.50 (+15.9%)` → máscara ascendente hacia `Ventas` + foco en `16 Dic` → split espacial 3D con `Centro de Notificaciones` real a la derecha + toast Sonner + micro-SFX KDS. |
+| **6** | **Ecosistema 360 y Cierre** | `00:44.5 – 00:54.0` | `285 f` / `285 f` | *"Una sola plataforma para tu equipo y tus comensales. Food360. Todo tu restaurante, conectado."* | Travelling orbital 3D real recorriendo Cliente + Dashboard + KDS unidos por arcos `TubeGeometry` traseros con pulsos de señal → convergencia al cierre oficial **Food360** enmarcado por halo orbital 3D. |

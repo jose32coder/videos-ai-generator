@@ -1,0 +1,40 @@
+{
+  "name": "videos-ai-studio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Estudio audiovisual multi-proyecto con Remotion, React, TypeScript y React Three Fiber (16:9, 9:16 y 1:1).",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "new:project": "tsx scripts/new-project.ts",
+    "render": "tsx scripts/render.ts",
+    "capture:food360": "tsx scripts/projects/food360/capture-app.ts",
+    "audio:food360": "tsx scripts/projects/food360/generate-audio.ts",
+    "voice:check": "tsx scripts/elevenlabs-voiceover.ts --check",
+    "voice:voices": "tsx scripts/elevenlabs-voiceover.ts --voices",
+    "voice:sample": "tsx scripts/elevenlabs-voiceover.ts --sample",
+    "voice:generate": "tsx scripts/elevenlabs-voiceover.ts --generate",
+    "render:preview": "tsx scripts/render.ts --preview-v2",
+    "render:stills": "tsx scripts/render.ts --stills-v2",
+    "render:final": "tsx scripts/render.ts --final-v2",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/cli": "4.0.290",
+    "@remotion/three": "4.0.290",
+    "@remotion/transitions": "4.0.290",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.290",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "@types/react": "^18.3.18",
+    "@types/three": "^0.170.0",
+    "playwright": "^1.51.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
